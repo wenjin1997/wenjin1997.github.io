@@ -4,7 +4,7 @@ layout:     post
 title:      "滑动窗口相关算法"
 # subtitle:   "Java并发编程的艺术笔记"
 # excerpt: "Java并发编程的艺术笔记"
-author:     "谢文进"
+author: "Jade Xie"
 date:       2022-05-07
 description: "总结滑动窗口相关LeetCode题目。"
 # image: "/img/2022-03-28-The-Art-of-Java-Concurrency-Programming/background.jpg"

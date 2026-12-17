@@ -4,7 +4,7 @@ layout:     post
 title:      "欧拉方法、隐式欧拉方法"
 # subtitle:   "欧拉方法、隐式欧拉方法"
 # excerpt: "欧拉方法、隐式欧拉方法"
-author:     "谢文进"
+author: "Jade Xie"
 date:       2021-03-11
 # description: "欧拉方法、隐式欧拉方法"
 cover: "/img/2021-03-11-eluer-method/background.jpg"

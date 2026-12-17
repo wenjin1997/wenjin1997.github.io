@@ -3,7 +3,7 @@ layout:     post
 
 title:      "vuepress配置博客支持数学公式"
 # description: "用数值的方法求解热传导方程，使用最简显格式进行推导。"
-author:     "谢文进"
+author: "Jade Xie"
 date:       2022-03-09
 # image: "/img/2021-03-11-eluer-method/background.jpg"
 published: 2022-03-09 

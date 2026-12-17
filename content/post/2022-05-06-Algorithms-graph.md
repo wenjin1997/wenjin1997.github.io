@@ -4,7 +4,7 @@ layout:     post
 title:      "图相关算法"
 # subtitle:   "Java并发编程的艺术笔记"
 # excerpt: "Java并发编程的艺术笔记"
-author:     "谢文进"
+author: "Jade Xie"
 date:       2022-05-06
 description: "图的遍历、图中判断是否有环、拓扑排序等。"
 # image: "/img/2022-03-28-The-Art-of-Java-Concurrency-Programming/background.jpg"

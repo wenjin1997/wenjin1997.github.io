@@ -5,7 +5,7 @@ title:      "Cryptographic and Physical Zero-Knowledge Proof Systems for Solutio
 # excerpt: "Zero Knowledge Proofs:An illustrated primer"
 description: "论文《Cryptographic and Physical Zero-Knowledge Proof Systems for Solutions of Sudoku Puzzles》的笔记，数独问题的密码学和物理零知识证明系统。。"
 date:       2022-11-29
-author:     "谢文进"
+author: "Jade Xie"
 cover: "/img/2022-11-29-Cryptographic-and-Physical-Zero-Knowledge-Proof-Systems-for-Solutions-of-Sudoku-Puzzles/background.jpg"
 published: 2022-11-29
 tags:

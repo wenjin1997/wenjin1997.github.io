@@ -4,7 +4,7 @@ layout:     post
 title:        "Programming Rust"
 # subtitle:   "Java并发编程的艺术笔记"
 # excerpt:    "Java并发编程的艺术笔记"
-author:       "谢文进"
+author: "Jade Xie"
 date:         2022-07-05
 description:  "记录了学习《Programming Rust》笔记。"
 # image:      "/img/2022-03-28-The-Art-of-Java-Concurrency-Programming/background.jpg"

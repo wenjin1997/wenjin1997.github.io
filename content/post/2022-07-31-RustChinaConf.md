@@ -4,7 +4,7 @@ layout:     post
 title:        "Rust开发者大会"
 # subtitle:   "Java并发编程的艺术笔记"
 # excerpt:    "Java并发编程的艺术笔记"
-author:       "谢文进"
+author: "Jade Xie"
 date:         2022-07-07
 description:  "记录2022Rust开发者大会一些演讲的笔记。"
 # image:      "/img/2022-03-28-The-Art-of-Java-Concurrency-Programming/background.jpg"

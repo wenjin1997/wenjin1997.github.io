@@ -5,7 +5,7 @@ subtitle:   ""
 # excerpt: "Zero Knowledge Proofs:An illustrated primer"
 description: "记录阅读文章《Zero Knowledge Proofs:An illustrated primer》笔记。"
 date:       2022-11-16
-author:     "谢文进"
+author: "Jade Xie"
 cover: "/img/2022-11-16-Zero-Knowledge-Proofs-An-illustrated-primer/background.jpg"
 published: 2022-11-16 
 tags:

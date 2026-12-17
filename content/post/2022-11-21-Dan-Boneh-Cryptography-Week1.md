@@ -5,7 +5,7 @@ title:      "Dan Boneh Cryptography I Week1"
 # excerpt: "Zero Knowledge Proofs:An illustrated primer"
 description: "Dan Boneh Cryptography I 课程第一周笔记。"
 date:       2022-11-21
-author:     "谢文进"
+author: "Jade Xie"
 cover: "/img/2022-11-21-Dan-Boneh-Cryptography-Week1/background.jpg"
 published: 2022-11-21
 tags:

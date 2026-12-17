@@ -4,7 +4,7 @@ layout:     post
 title:      "现代操作系统笔记"
 # subtitle:   "Java并发编程的艺术笔记"
 # excerpt: "Java并发编程的艺术笔记"
-author:     "谢文进"
+author: "Jade Xie"
 date:       2022-07-01
 description: "《现代操作系统》第1、2、3、6章部分笔记。"
 # image: "/img/2022-03-28-The-Art-of-Java-Concurrency-Programming/background.jpg"

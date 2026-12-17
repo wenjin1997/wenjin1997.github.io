@@ -3,7 +3,7 @@ showonlyimage: true
 title:      "《练习的心态：如何培养耐心、专注和自律》"
 description: "记录《练习的心态：如何培养耐心、专注和自律》读后感。"
 date:       2020-03-10
-author:     "谢文进"
+author: "Jade Xie"
 published: 2020-03-10
 tags:
     - 阅读

@@ -5,7 +5,7 @@ title:      "安比实验室零知识证明介绍系列文章"
 # excerpt: "Zero Knowledge Proofs:An illustrated primer"
 # description: "文章《The Incredible Machine》的笔记，通过数独的故事解释什么是零知识证明。"
 date:       2022-11-30
-author:     "谢文进"
+author: "Jade Xie"
 cover: "/img/2022-11-30-sec-bit-zkp-summary/toni-osmundson-ZQtk_VAvO7Y-unsplash.jpeg"
 published: 2022-11-30
 tags:

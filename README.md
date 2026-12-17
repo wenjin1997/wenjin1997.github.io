@@ -28,6 +28,8 @@ When using Hugo 0.172.3, you also need to install [Dart Sass](https://sass-lang.
 
 ## Writing and Customization
 
+Pair each Chinese post (`name.md`) with an English translation (`name.en.md`) in the same directory. Keep the same relative `URL` in both files. Hugo adds the `/en/` prefix and links the translations in the language menu.
+
 Blog posts are stored in [content/post](content/post), while images are placed in [static/img](static/img). Here is an example of the YAML front matter for a Markdown post:
 
 ```yaml

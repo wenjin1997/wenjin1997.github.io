@@ -22,17 +22,17 @@ post = "/p/:slug/"
 page = "/:slug/"
 
 [module]
-  # Share untranslated posts between the Chinese and English interfaces.
+  # Share utility pages across languages.
   [[module.mounts]]
   source = "content"
   target = "content"
   sites.matrix.languages = ["zh-cn", "en"]
-  files = ["_index.md", "post/**", "archives/**", "categories/**", "page/**"]
+  files = ["_index.md", "archives/**", "categories/**", "page/**"]
 
   [[module.mounts]]
   source = "content"
   target = "content"
-  files = ["about*.md"]
+  files = ["about*.md", "post/**"]
 
   [[module.mounts]]
   source = "static"
