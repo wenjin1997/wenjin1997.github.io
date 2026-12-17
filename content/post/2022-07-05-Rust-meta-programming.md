@@ -14,7 +14,7 @@ tags:
      - 元编程
 
 categories:   [ Tech ]
-URL:          "/2022/07/05/Rust-meta-programming/"
+URL:          "2022/07/05/Rust-meta-programming/"
 ---
 元编程技术大概分为：
 

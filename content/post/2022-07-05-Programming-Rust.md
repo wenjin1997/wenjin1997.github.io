@@ -14,7 +14,7 @@ tags:
      - 笔记
 
 categories:   [ Tech ]
-URL:          "/2022/07/05/Programming-Rust/"
+URL:          "2022/07/05/Programming-Rust/"
 ---
 
 记录了学习《Programming Rust》笔记。

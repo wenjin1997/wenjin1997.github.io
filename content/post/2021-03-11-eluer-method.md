@@ -7,7 +7,7 @@ title:      "欧拉方法、隐式欧拉方法"
 author:     "谢文进"
 date:       2021-03-11
 # description: "欧拉方法、隐式欧拉方法"
-image: "/img/2021-03-11-eluer-method/background.jpg"
+cover: "/img/2021-03-11-eluer-method/background.jpg"
 published: 2021-03-11 
 tags:
      - 欧拉方法
@@ -16,7 +16,7 @@ tags:
      - 微分方程数值解 
 
 categories: [ Math ]
-URL: "/2021/03/11/euler-method/"
+URL: "2021/03/11/euler-method/"
 math: true
 ---
 

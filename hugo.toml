@@ -1,0 +1,87 @@
+baseURL = "https://wenjin1997.github.io/"
+title = "Jade's Blog"
+theme = "reimu"
+defaultContentLanguage = "zh-cn"
+hasCJKLanguage = true
+
+[languages.zh-cn]
+label = "简体中文"
+locale = "zh-CN"
+weight = 1
+
+[languages.en]
+label = "English"
+locale = "en"
+weight = 2
+
+[pagination]
+pagerSize = 5
+
+[permalinks.page]
+post = "/p/:slug/"
+page = "/:slug/"
+
+[module]
+  # Share untranslated posts between the Chinese and English interfaces.
+  [[module.mounts]]
+  source = "content"
+  target = "content"
+  sites.matrix.languages = ["zh-cn", "en"]
+  files = ["_index.md", "post/**", "archives/**", "categories/**", "page/**"]
+
+  [[module.mounts]]
+  source = "content"
+  target = "content"
+  files = ["about*.md"]
+
+  [[module.mounts]]
+  source = "static"
+  target = "static"
+
+  [[module.mounts]]
+  source = "assets/img/ghost.jpg"
+  target = "static/avatar/ghost.jpg"
+
+[[cascade]]
+target.path = "/post/**"
+params.math = true
+
+[markup.goldmark.renderer]
+unsafe = true
+
+[markup.goldmark.extensions.passthrough]
+enable = true
+delimiters.block = [['\[', '\]'], ['$$', '$$']]
+delimiters.inline = [['\(', '\)'], ['$', '$']]
+
+[markup.tableOfContents]
+startLevel = 2
+endLevel = 4
+
+[markup.highlight]
+guessSyntax = true
+noClasses = false
+tabWidth = 4
+
+[params]
+injector.head_end = '<link rel="stylesheet" href="/css/post-cards.css">'
+paginate.archive = 50
+author = "Jade"
+email = ""
+description = "Keep Learning and Thinking!"
+subtitle.text = "Keep Learning and Thinking!"
+avatar = "ghost.jpg"
+mainSections = ["post"]
+local_search = "search/"
+hide_nav_rss = true
+menu = [
+  { name = "home", url = "" },
+  { name = "archives", url = "archives/" },
+  { name = "about", url = "about/" },
+  { name = "friend", url = "links/" }
+]
+social.github = "https://github.com/wenjin1997"
+social.twitter = "https://twitter.com/ChinnellHeish"
+footer.busuanzi = false
+rss.showFullContent = true
+font.enable = false

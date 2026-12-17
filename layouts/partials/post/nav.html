@@ -1,0 +1,19 @@
+{{- if or .PrevInSection .NextInSection -}}
+  <nav id="article-nav" aria-label="Article navigation" data-aos="{{ .Site.Params.animation.options.article.nav }}">
+    {{- range slice (dict "page" .PrevInSection "side" "left" "label" "newer") (dict "page" .NextInSection "side" "right" "label" "older") -}}
+      {{- if .page -}}
+        {{- $cover := partial "helpers/postCover.html" .page -}}
+        {{- $title := .page.Title | default "(no title)" -}}
+        {{- $label := i18n .label -}}
+        <div class="article-nav-link-wrap {{ .side }}{{ if not $cover }} no-cover{{ end }}">
+          {{- with $cover -}}
+            <img data-src="{{ . | relURL }}" data-sizes="auto" alt="" class="lazyload" />
+          {{- end -}}
+          <a href="{{ .page.RelPermalink }}" aria-label="{{ $label }}: {{ $title }}" title="{{ $label }}: {{ $title }}"></a>
+          <div class="article-nav-caption">{{ $label }}</div>
+          <h3 class="article-nav-title">{{ $title }}</h3>
+        </div>
+      {{- end -}}
+    {{- end -}}
+  </nav>
+{{- end -}}

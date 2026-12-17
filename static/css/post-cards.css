@@ -1,0 +1,77 @@
+.post-wrap.no-cover {
+  height: auto;
+  margin-bottom: 20px;
+}
+
+.no-cover .post-info {
+  padding: 24px 30px;
+  height: auto;
+}
+
+.no-cover .post-meta {
+  justify-content: flex-start;
+  margin-left: -12px;
+}
+
+.no-cover .post-title {
+  padding: 12px 0 8px;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  line-height: 1.35;
+}
+
+.article-nav-link-wrap.no-cover {
+  background: var(--color-wrap);
+  color: var(--grey-7);
+  min-width: 0;
+}
+
+.no-cover .article-nav-caption,
+.no-cover .article-nav-title {
+  text-shadow: none;
+  overflow-wrap: anywhere;
+}
+
+.no-cover .article-nav-title {
+  color: var(--color-link);
+}
+
+@media (max-width: 767px) {
+  .no-cover .post-info { padding: 18px; }
+  .no-cover .post-title { font-size: 20px; }
+  .no-cover .post-meta { margin-left: -6px; }
+  .no-cover .post-meta span { margin: 0 6px; font-size: 12px; }
+}
+
+/* A three-line clamp can cut through fractions and multiline equations. */
+.post-wrap:has(.post-article .katex) {
+  height: auto;
+}
+
+.post-wrap:has(.post-article .katex) .post-info {
+  height: auto;
+  min-width: 0;
+}
+
+.post-article:has(.katex) {
+  display: block;
+  overflow-x: auto;
+  padding-block: 4px;
+}
+
+.post-article .katex-display {
+  margin: 0.5em 0;
+  width: max-content;
+  min-width: 100%;
+}
+
+/* Keep wide equations scrollable above the card's full-size link. */
+.post-article:has(.katex) .katex-display > .katex {
+  position: relative;
+}
+
+@media (max-width: 767px) {
+  .post-wrap:has(.post-article .katex) .post-cover {
+    height: 180px;
+  }
+}

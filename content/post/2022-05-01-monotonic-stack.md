@@ -14,7 +14,7 @@ tags:
      - LeetCode
 
 categories: [ Tech ]
-URL: "/2022/05/01/monotonic-stack"
+URL: "2022/05/01/monotonic-stack"
 ---
 ## 下一个更大元素
 单调栈的一个应用是求下一个更大的元素。其中用到的较多的是接口`Deque`，类图结构如下：

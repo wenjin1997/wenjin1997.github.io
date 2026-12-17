@@ -14,7 +14,7 @@ tags:
      - ConcurrentHashMap
 
 categories: [ Tech ]
-URL: "/2022/05/06/ConcurrentHashMap/"
+URL: "2022/05/06/ConcurrentHashMap/"
 ---
 ## JDK 1.7
 ### 构造方法

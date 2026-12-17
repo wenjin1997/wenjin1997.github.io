@@ -1,0 +1,31 @@
+{{- /* Use plain text for prose and render only complete math spans. */ -}}
+{{- $text := .Description -}}
+{{- if not $text -}}
+  {{- $text = .Summary | plainify | htmlUnescape -}}
+{{- end -}}
+{{- $text = $text | default .RawContent -}}
+{{- $math := slice -}}
+{{- if .Params.math -}}
+  {{- $math = findRE `(?s)\$\$.+?\$\$|\\\[.+?\\\]|\\\(.+?\\\)|\$[^$\n]+\$` $text -}}
+{{- end -}}
+{{- if not $math -}}
+  {{- $text | truncate 300 -}}
+{{- else -}}
+  {{- range $math -}}
+    {{- $before := index (split $text .) 0 -}}
+    {{- $before -}}
+    {{- $text = strings.TrimPrefix (print $before .) $text -}}
+    {{- $block := or (hasPrefix . "$$") (hasPrefix . "\\[") -}}
+    {{- $size := cond (and (hasPrefix . "$") (not $block)) 1 2 -}}
+    {{- $tex := substr . $size (mul -1 $size) -}}
+    {{- with try (transform.ToMath $tex (dict "displayMode" $block "output" "htmlAndMathml")) -}}
+      {{- if .Err -}}
+        {{- warnf "Summary math in %s: %s" $.RelPermalink .Err -}}
+        {{- $tex -}}
+      {{- else -}}
+        {{- .Value -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+  {{- $text -}}
+{{- end -}}

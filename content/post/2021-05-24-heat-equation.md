@@ -15,7 +15,7 @@ tags:
      - 数学
 
 categories: [ Math ]
-URL: "/2021/05/24/heat-equation/"
+URL: "2021/05/24/heat-equation/"
 ---
 
 # 最简显格式

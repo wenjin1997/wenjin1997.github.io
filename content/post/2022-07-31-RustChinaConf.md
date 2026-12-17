@@ -14,7 +14,7 @@ tags:
      - 笔记
 
 categories:   [ Tech ]
-URL:          "/2022/07/31/RustChinaConf/"
+URL:          "2022/07/31/RustChinaConf/"
 ---
 
 ## Rustdoc：你可以用它做什么，以及它的未来

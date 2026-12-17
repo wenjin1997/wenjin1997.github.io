@@ -6,14 +6,14 @@ title:      "How to explain zero-knowledge protocols to your children"
 description: "文章《How to explain zero-knowledge protocols to your children》的笔记，通过阿里巴巴与大盗的故事解释什么是零知识证明。"
 date:       2022-11-28
 author:     "谢文进"
-image: "/img/2022-11-28-How-to-explain-zero-knowledge-protocols-to-your-children/background.jpg"
+cover: "/img/2022-11-28-How-to-explain-zero-knowledge-protocols-to-your-children/background.jpg"
 published: 2022-11-28
 tags:
     - ZKP
     - 笔记 
 
 categories: [ ZKP ]
-URL: "/2022/11/28/How-to-explain-zero-knowledge-protocols-to-your-children/"
+URL: "2022/11/28/How-to-explain-zero-knowledge-protocols-to-your-children/"
 ---
 
 在文章 **[How to explain zero-knowledge protocols to your children](http://pages.cs.wisc.edu/~mkowalcz/628.pdf)** 中通过阿里巴巴与神秘的洞穴的故事介绍了什么是零知识证明。中文翻译文章见[【译】How to Explain Zero-Knowledge Protocols to Your Children](https://blog.dreamerryao.wiki/archives/%E8%AF%91howtoexplainzero-knowledgeprotocolstoyourchildren)。下面简要记录文章的笔记：

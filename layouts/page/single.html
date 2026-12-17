@@ -1,0 +1,18 @@
+{{ define "main" }}
+  {{ if .Params.links }}
+    <div class="friend-wrap">
+      {{ range .Params.links }}
+        <div class="friend-item-wrap">
+          <a href="{{ .website }}" aria-label="{{ .title }}" target="_blank" rel="noopener noreferrer"></a>
+          <div class="friend-icon-wrap"><img src="{{ .image }}" alt=""></div>
+          <div class="friend-info-wrap">
+            <div class="friend-name">{{ .title }}</div>
+            <div class="friend-desc">{{ .description }}</div>
+          </div>
+        </div>
+      {{ end }}
+    </div>
+  {{ else }}
+    {{ partial "article.html" . }}
+  {{ end }}
+{{ end }}

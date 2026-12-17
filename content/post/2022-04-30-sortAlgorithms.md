@@ -15,7 +15,7 @@ tags:
      - 排序
 
 categories: [ Tech ]
-URL: "/2022/04/30/sortAlgorithms"
+URL: "2022/04/30/sortAlgorithms"
 ---
 参考[十大经典排序算法](https://www.runoob.com/w3cnote/ten-sorting-algorithm.html)。
 

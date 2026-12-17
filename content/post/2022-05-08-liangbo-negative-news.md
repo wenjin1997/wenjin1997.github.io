@@ -15,7 +15,7 @@ tags:
      - 服务器
 
 categories: [ Tech ]
-URL: "/2022/05/08/liangbo-negative-news/"
+URL: "2022/05/08/liangbo-negative-news/"
 ---
 ## 任务
 这是梁博云实习的第一个项目，发现负面新闻。

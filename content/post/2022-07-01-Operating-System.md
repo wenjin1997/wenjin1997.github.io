@@ -14,7 +14,7 @@ tags:
      - 笔记
 
 categories: [ Tech ]
-URL: "/2022/07/01/Operating-System/"
+URL: "2022/07/01/Operating-System/"
 ---
 
 # 第1章 引论

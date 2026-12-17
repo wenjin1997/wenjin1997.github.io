@@ -6,14 +6,14 @@ subtitle:   ""
 description: "记录阅读文章《Zero Knowledge Proofs:An illustrated primer》笔记。"
 date:       2022-11-16
 author:     "谢文进"
-image: "/img/2022-11-16-Zero-Knowledge-Proofs-An-illustrated-primer/background.jpg"
+cover: "/img/2022-11-16-Zero-Knowledge-Proofs-An-illustrated-primer/background.jpg"
 published: 2022-11-16 
 tags:
     - ZKP
     - 笔记 
 
 categories: [ ZKP ]
-URL: "/2022/11/16/Zero-Knowledge-Proofs-An-illustrated-primer/"
+URL: "2022/11/16/Zero-Knowledge-Proofs-An-illustrated-primer/"
 ---
 
 原文链接：[Zero Knowledge Proofs: An illustrated primer](https://blog.cryptographyengineering.com/2014/11/27/zero-knowledge-proofs-illustrated-primer/)。本篇文章通过图三色问题来介绍什么是零知识证明。

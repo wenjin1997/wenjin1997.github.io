@@ -14,7 +14,7 @@ tags:
      - 异步
 
 categories:   [ Tech ]
-URL:          "/2022/07/07/Rust-async/"
+URL:          "2022/07/07/Rust-async/"
 ---
 
 本章至下而上的方式来带领大家理解异步编程:

@@ -15,7 +15,7 @@ tags:
      - 图
 
 categories: [ Tech ]
-URL: "/2022/05/06/Algorithms-graph/"
+URL: "2022/05/06/Algorithms-graph/"
 ---
 ## 图的遍历
 ```java

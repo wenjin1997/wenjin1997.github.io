@@ -1,0 +1,47 @@
+{{ define "main" }}
+  {{ $english := eq .Language.Lang "en" }}
+  <article class="article">
+    <div class="article-inner">
+      <div class="article-entry">
+        <input type="search" id="query" aria-label="{{ if $english }}Search posts{{ else }}搜索文章{{ end }}"
+          placeholder="{{ if $english }}Search titles or content{{ else }}搜索文章标题或正文{{ end }}"
+          style="width:100%;padding:0.85rem 1rem;border:1px solid var(--color-link);border-radius:12px;background:transparent;color:inherit;font:inherit">
+        <p id="status" role="status">{{ if $english }}Loading posts…{{ else }}正在加载文章…{{ end }}</p>
+        <ul id="results"></ul>
+      </div>
+    </div>
+  </article>
+  <script>
+    (async () => {
+      const input = document.getElementById("query");
+      const status = document.getElementById("status");
+      const results = document.getElementById("results");
+      const english = {{ $english }};
+      input.value = new URLSearchParams(location.search).get("keyword") || "";
+      try {
+        const response = await fetch({{ (.OutputFormats.Get "json").RelPermalink }});
+        if (!response.ok) throw new Error(response.status);
+        const posts = await response.json();
+        function search() {
+          const query = input.value.trim().toLowerCase();
+          const matches = posts.filter(post => (post.title + " " + post.content).toLowerCase().includes(query));
+          status.textContent = english
+            ? (query ? "Results" : "All posts") + " (" + matches.length + ")"
+            : (query ? "找到 " : "全部 ") + matches.length + " 篇文章";
+          results.replaceChildren(...matches.map(post => {
+            const item = document.createElement("li");
+            const link = document.createElement("a");
+            link.href = post.permalink;
+            link.textContent = post.title;
+            item.append(link);
+            return item;
+          }));
+        }
+        input.addEventListener("input", search);
+        search();
+      } catch {
+        status.textContent = english ? "Search failed to load. Please refresh the page." : "搜索索引加载失败，请刷新页面重试。";
+      }
+    })();
+  </script>
+{{ end }}

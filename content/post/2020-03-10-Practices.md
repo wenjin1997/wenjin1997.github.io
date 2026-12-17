@@ -9,7 +9,7 @@ tags:
     - 阅读
 
 categories: [ Reading ]
-URL: "/2020/03/10/Practices/"
+URL: "2020/03/10/Practices/"
 ---
 ## 书籍信息  
 * 书名：《练习的心态：如何培养耐心、专注和自律》

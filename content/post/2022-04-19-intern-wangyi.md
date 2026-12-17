@@ -14,7 +14,7 @@ tags:
      - 面试
 
 categories: [ Tech ]
-URL: "/2022/04/19/intern-wangyi"
+URL: "2022/04/19/intern-wangyi"
 ---
 ## 打印字母“O”
 给一个数n，打印4n行字符串，是一个大“O”的形状。

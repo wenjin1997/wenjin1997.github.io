@@ -6,14 +6,14 @@ title:      "Cryptographic and Physical Zero-Knowledge Proof Systems for Solutio
 description: "论文《Cryptographic and Physical Zero-Knowledge Proof Systems for Solutions of Sudoku Puzzles》的笔记，数独问题的密码学和物理零知识证明系统。。"
 date:       2022-11-29
 author:     "谢文进"
-image: "/img/2022-11-29-Cryptographic-and-Physical-Zero-Knowledge-Proof-Systems-for-Solutions-of-Sudoku-Puzzles/background.jpg"
+cover: "/img/2022-11-29-Cryptographic-and-Physical-Zero-Knowledge-Proof-Systems-for-Solutions-of-Sudoku-Puzzles/background.jpg"
 published: 2022-11-29
 tags:
     - ZKP
     - 笔记 
 
 categories: [ ZKP ]
-URL: "/2022/11/29/Cryptographic-and-Physical-Zero-Knowledge-Proof-Systems-for-Solutions-of-Sudoku-Puzzles/"
+URL: "2022/11/29/Cryptographic-and-Physical-Zero-Knowledge-Proof-Systems-for-Solutions-of-Sudoku-Puzzles/"
 ---
 论文见[Cryptographic and Physical Zero-Knowledge Proof Systems for Solutions of Sudoku Puzzles](https://link.springer.com/content/pdf/10.1007/s00224-008-9119-9.pdf)。本篇论文详细的介绍了关于数独问题的密码学和物理上的零知识证明协议。可以了解到零知识证明协议的完整过程，一般步骤有哪些。
 

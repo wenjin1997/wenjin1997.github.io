@@ -6,14 +6,14 @@ subtitle:   ""
 description: "记录阅读文章《Zero Knowledge Proofs: An illustrated primer, Part 2》笔记。"
 date:       2022-11-30
 author:     "谢文进"
-image: "/img/2022-11-30-Zero-Knowledge-Proofs-An-illustrated-primer-Part2/background.jpg"
+cover: "/img/2022-11-30-Zero-Knowledge-Proofs-An-illustrated-primer-Part2/background.jpg"
 published: 2022-11-30 
 tags:
     - ZKP
     - 笔记 
 
 categories: [ ZKP ]
-URL: "/2022/11/30/Zero-Knowledge-Proofs-An-illustrated-primer-Part2/"
+URL: "2022/11/30/Zero-Knowledge-Proofs-An-illustrated-primer-Part2/"
 ---
 原文链接：[Zero Knowledge Proofs: An illustrated primer, Part 2](https://blog.cryptographyengineering.com/2017/01/21/zero-knowledge-proofs-an-illustrated-primer-part-2/)。这篇博客通过Schnorr协议详细讲解了零知识证明中的完备性、可靠性以及零知识，对于弄懂提取器、模拟器以及零知识等概念很有帮助。之前对于模拟器的作用有些懵懵懂懂，现在看完后有一种透彻的感觉😃。
 

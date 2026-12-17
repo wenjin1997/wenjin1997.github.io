@@ -13,7 +13,7 @@ tags:
      - vuepress
 
 categories: [ Tech ]
-URL: "/2022/03/09/mathEquationBlog/"
+URL: "2022/03/09/mathEquationBlog/"
 ---
 
 主要参考[vuepress-theme-reco设置math公式](https://www.1024sou.com/article/642755.html)。

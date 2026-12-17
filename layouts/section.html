@@ -1,0 +1,7 @@
+{{ define "main" }}
+  <div class="archives-outer-wrap">
+    {{ $pages := .Paginate .RegularPages.ByDate.Reverse }}
+    {{ partial "list.html" (dict "paginator" ($pages.Pages.GroupByDate "2006") "ctx" .) }}
+  </div>
+  {{ partial "pagination.html" . }}
+{{ end }}

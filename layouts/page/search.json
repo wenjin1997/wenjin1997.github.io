@@ -1,0 +1,5 @@
+{{- $posts := slice -}}
+{{- range where site.RegularPages "Section" "in" site.Params.mainSections -}}
+  {{- $posts = $posts | append (dict "title" .Title "content" .RawContent "permalink" .RelPermalink "date" .Date "image" .Params.cover) -}}
+{{- end -}}
+{{- $posts | jsonify -}}

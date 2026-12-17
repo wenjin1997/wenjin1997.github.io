@@ -7,14 +7,14 @@ title:      "Java并发编程的艺术笔记"
 author:     "谢文进"
 date:       2022-03-28
 # description: "Java并发编程的艺术笔记"
-image: "/img/2022-03-28-The-Art-of-Java-Concurrency-Programming/background.jpg"
+cover: "/img/2022-03-28-The-Art-of-Java-Concurrency-Programming/background.jpg"
 published: 2022-03-28 
 tags:
     - Java
     - 并发 
 
 categories: [ Tech ]
-URL: "/2022/03/28/The-Art-of-Java-Concurrency-Programming/"
+URL: "2022/03/28/The-Art-of-Java-Concurrency-Programming/"
 ---
 
 # 第2章 Java并发机制的底层实现原理

@@ -14,7 +14,7 @@ tags:
      - Java
 
 categories: [ Tech ]
-URL: "/2022/05/06/interview-hotstar1/"
+URL: "2022/05/06/interview-hotstar1/"
 ---
 面试问题：
 

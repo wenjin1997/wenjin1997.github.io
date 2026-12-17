@@ -1,0 +1,6 @@
+{{- /* Reimu also accepts false and rgb(...) for article headers. */ -}}
+{{- $cover := .Params.cover | default "" -}}
+{{- if or (not $cover) (strings.HasPrefix $cover "rgb") -}}
+  {{- $cover = "" -}}
+{{- end -}}
+{{- return $cover -}}

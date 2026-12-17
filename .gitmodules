@@ -1,0 +1,3 @@
+[submodule "themes/reimu"]
+	path = themes/reimu
+	url = https://github.com/wenjin1997/hugo-theme-reimu.git

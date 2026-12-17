@@ -15,7 +15,7 @@ tags:
      - 滑动窗口
 
 categories: [ Tech ]
-URL: "/2022/05/07/Algorithms-sliding-window/"
+URL: "2022/05/07/Algorithms-sliding-window/"
 ---
 ## 滑动窗口
 滑动窗口模板：
